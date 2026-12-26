@@ -1,0 +1,57 @@
+/* CTA Banner */
+.cta-banner {
+    padding: 5rem 5%;
+    background: linear-gradient(135deg, #ff4500, #ff8c00);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.cta-banner::before {
+    content: '🏍️';
+    position: absolute;
+    font-size: 15rem;
+    opacity: 0.1;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.cta-banner h2 {
+    font-size: 2.5rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 1rem;
+    position: relative;
+    z-index: 2;
+}
+
+.cta-banner p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    position: relative;
+    z-index: 2;
+}
+
+.btn-cta {
+    display: inline-block;
+    background: #0a0a0a;
+    color: #fff;
+    padding: 1rem 2.5rem;
+    border-radius: 50px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-decoration: none;
+    position: relative;
+    z-index: 2;
+    transition: 0.3s;
+    border: 2px solid #0a0a0a;
+}
+
+.btn-cta:hover {
+    background: transparent;
+    color: #0a0a0a;
+    border-color: #0a0a0a;
+}

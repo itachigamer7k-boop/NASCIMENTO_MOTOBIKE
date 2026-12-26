@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nascimento Motobike | Peças e Acessórios</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="logo">NASCIMENTO <span>MOTOBIKE</span></div>
+        <nav class="navbar">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#destaques">Destaques</a></li>
+                <li><a href="#produtos">Produtos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+        <a href="#" class="btn-whatsapp" data-whatsapp>
+            <i class="fab fa-whatsapp"></i> WhatsApp
+        </a>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>PEÇAS E ACESSÓRIOS<br><span>PARA SUA MOTO</span></h1>
+            <p>Qualidade, desempenho e estilo para quem vive sobre duas rodas.</p>
+            <a href="#produtos" class="btn-hero">Explorar Produtos</a>
+        </div>
+    </section>
+
+    <!-- Destaques -->
+    <section class="destaques" id="destaques">
+        <h2 class="section-title">NOSSOS <span>DIFERENCIAIS</span></h2>
+        <div class="cards-grid">
+            
+            <div class="card fade-up">
+                <i class="fas fa-shield-alt"></i>
+                <h3>Garantia de Qualidade</h3>
+                <p>Produtos originais e de marcas renomadas. Sua moto merece o melhor desempenho.</p>
+            </div>
+            <div class="card fade-up">
+                <i class="fas fa-headset"></i>
+                <h3>Suporte Especializado</h3>
+                <p>Equipe pronta para ajudar você a escolher a peça certa para sua motocicleta.</p>
+            </div>
+            <div class="card fade-up">
+                <i class="fas fa-credit-card"></i>
+                <h3>Pagamento Facilitado</h3>
+                <p>Parcele em até 12x no cartão ou pague via PIX com desconto especial.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Produtos (Carrossel) -->
+    <section class="produtos" id="produtos">
+        <h2 class="section-title">PRODUTOS <span>EM DESTAQUE</span></h2>
+
+        <div class="carousel" id="carousel">
+            <!-- Seta esquerda -->
+            <button class="carousel-btn carousel-btn-prev" aria-label="Produto anterior">
+                <i class="fas fa-angle-left"></i>
+            </button>
+
+            <!-- Trilha do carrossel -->
+            <div class="carousel-viewport">
+                <ul class="carousel-track" id="carousel-track">
+
+                    <li class="produto-card">
+                        <div class="produto-img">
+                            <img src="assets/images/kit-transmissão.jpg" alt="Kit Relação Completo">
+                        </div>
+                        <div class="produto-info">
+                            <h4>Kit Transmissão</h4>
+                            <div class="preco">R$ 52,90 <small>R$ 54,90</small></div>
+                            <button class="btn-comprar">Comprar</button>
+                        </div>
+                    </li>
+
+                    <li class="produto-card">
+                        <div class="produto-img">
+                            <img src="assets/images/oleo.jpg" alt="Óleo Motor 20W50">
+                        </div>
+                        <div class="produto-info">
+                            <h4>Óleo Motor 20W50</h4>
+                            <div class="preco">R$ 55,00 <small>R$ 58,00</small></div>
+                            <button class="btn-comprar">Comprar</button>
+                        </div>
+                    </li>
+
+                    <li class="produto-card">
+                        <div class="produto-img">
+                            <img src="assets/images/farol.jpg" alt="Farol LED Premium">
+                        </div>
+                        <div class="produto-info">
+                            <h4>Farol LED Premium</h4>
+                            <div class="preco">R$ 25,00 <small>R$ 28,00</small></div>
+                            <button class="btn-comprar">Comprar</button>
+                        </div>
+                    </li>
+
+                    <li class="produto-card">
+                        <div class="produto-img">
+                            <img src="assets/images/pneu.jpg" alt="Painel Digital">
+                        </div>
+                        <div class="produto-info">
+                            <h4>Painel Digital</h4>
+                            <div class="preco">R$ 175,00 <small>R$ 185,00</small></div>
+                            <button class="btn-comprar">Comprar</button>
+                        </div>
+                    </li>
+
+                    <li class="produto-card">
+                        <div class="produto-img">
+                            <img src="assets/images/escapamento.jpg" alt="Escapamento Esportivo">
+                        </div>
+                        <div class="produto-info">
+                            <h4>Escapamento Esportivo</h4>
+                            <div class="preco">R$ 599,90 <small>R$ 749,90</small></div>
+                            <button class="btn-comprar">Comprar</button>
+                        </div>
+                    </li>
+
+                    <li class="produto-card">
+                        <div class="produto-img">
+                            <img src="assets/images/retrovisor.jpg" alt="Retrovisor Esportivo">
+                        </div>
+                        <div class="produto-info">
+                            <h4>Retrovisor Esportivo</h4>
+                            <div class="preco">R$ 89,90 <small>R$ 129,90</small></div>
+                            <button class="btn-comprar">Comprar</button>
+                        </div>
+                    </li>
+
+                </ul>
+            </div>
+
+            <!-- Seta direita -->
+            <button class="carousel-btn carousel-btn-next" aria-label="Próximo produto">
+                <i class="fas fa-angle-right"></i>
+            </button>
+
+            <!-- Indicadores -->
+            <div class="carousel-dots" id="carousel-dots"></div>
+        </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="cta-banner">
+        <h2>PRECISA DE AJUDA PARA ESCOLHER?</h2>
+        <p>Fale com nosso time e encontre a peça ideal para sua moto.</p>
+        <a href="#" class="btn-cta" data-whatsapp>Falar no WhatsApp</a>
+    </section>
+
+    <!-- Contato -->
+    <section class="contato" id="contato">
+        <h2 class="section-title">ENTRE EM <span>CONTATO</span></h2>
+        <div class="contato-info">
+            <div class="contato-item fade-up">
+                <i class="fas fa-phone"></i>
+                <h4>Telefone</h4>
+                <p>(68) 99224-2850</p>
+            </div>
+            <div class="contato-item fade-up">
+                <i class="fas fa-envelope"></i>
+                <h4>E-mail</h4>
+                <p>contato@nascimentomotobike.com</p>
+            </div>
+            <div class="contato-item fade-up">
+                <i class="fas fa-location-dot"></i>
+                <h4>Endereço</h4>
+                <p>Estrada do Calafate, 186 
+                    Nova Esperança, Rio Branco/AC
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="logo">NASCIMENTO <span>MOTOBIKE</span></div>
+        <p id="footer-copy"></p>
+    </footer>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+
+</html>

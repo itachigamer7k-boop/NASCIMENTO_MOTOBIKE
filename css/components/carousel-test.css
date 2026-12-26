@@ -1,0 +1,92 @@
+/* ===== Carrossel ===== */
+.carousel {
+    position: relative;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 56px;
+    /* espaço para as setas */
+}
+
+.carousel-viewport {
+    overflow: hidden;
+    padding: 8px 0 16px;
+    /* espaço pro hover não cortar */
+}
+
+.carousel-track {
+    display: flex;
+    gap: 1.5rem;
+    transition: transform 0.6s cubic-bezier(0.65, 0, 0.35, 1);
+    will-change: transform;
+}
+
+.carousel-track .produto-card {
+    flex: 0 0 calc((100% - 4.5rem) / 4);
+    /* 3 cards por vez (2 gaps de 1.5rem) */
+    min-width: 0;
+}
+
+/* ===== Setas ===== */
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: rgba(255, 69, 0, 0.9);
+    color: #fff;
+    font-size: 1.4rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+    box-shadow: 0 6px 20px rgba(255, 69, 0, 0.4);
+    border: 2px solid transparent;
+}
+
+.carousel-btn:hover:not(:disabled) {
+    background: #ff8c00;
+    transform: translateY(-50%) scale(1.1);
+    box-shadow: 0 8px 25px rgba(255, 140, 0, 0.6);
+}
+
+.carousel-btn:disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+    background: #444;
+    box-shadow: none;
+}
+
+.carousel-btn-prev {
+    left: 0;
+}
+
+.carousel-btn-next {
+    right: 0;
+}
+
+/* ===== Indicadores (dots) ===== */
+.carousel-dots {
+    display: flex;
+    justify-content: center;
+    gap: 0.6rem;
+    margin-top: 1.5rem;
+}
+
+.carousel-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #444;
+    transition: 0.3s;
+    cursor: pointer;
+    padding: 0;
+}
+
+.carousel-dot.active {
+    background: linear-gradient(45deg, #ff4500, #ff8c00);
+    width: 28px;
+    border-radius: 10px;
+}

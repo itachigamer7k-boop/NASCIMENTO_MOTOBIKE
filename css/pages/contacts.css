@@ -1,0 +1,58 @@
+ /* Contato */
+ .contato {
+     padding: 6rem 5%;
+     background: #0f0f0f;
+     text-align: center;
+ }
+
+ .contato-info {
+     display: flex;
+     flex-wrap: wrap;
+     justify-content: center;
+     gap: 3rem;
+     max-width: 900px;
+     margin: 0 auto;
+ }
+
+ .contato-item {
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     gap: 1rem;
+
+     /* ✅ Novas regras */
+     max-width: 260px;
+     /* limita a largura — evita esticar */
+     min-width: 0;
+     /* ESSENCIAL: permite o flex encolher o item */
+     flex: 1 1 260px;
+     /* cresce até 260, mas pode encolher */
+ }
+
+ .contato-item i {
+     font-size: 2.5rem;
+     color: #ff4500;
+ }
+
+ .contato-item h4 {
+     font-size: 1.1rem;
+     font-weight: 700;
+     text-transform: uppercase;
+     letter-spacing: 1px;
+ }
+
+ .contato-item p {
+     color: #aaa;
+     font-size: 0.95rem;
+     line-height: 1.5;
+
+     /* ✅ Quebra o texto em várias linhas */
+     overflow-wrap: break-word;
+     /* quebra palavras longas (URLs, emails) */
+     word-wrap: break-word;
+     /* fallback pra navegadores antigos */
+     hyphens: auto;
+     /* hifeniza se precisar */
+     max-width: 100%;
+     /* nunca passa do container */
+ }

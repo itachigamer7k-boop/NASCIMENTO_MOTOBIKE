@@ -1,0 +1,29 @@
+/* BASE */
+@import url('./base/reset.css');
+
+
+/* LAYOUT */
+@import url('./layout/header.css');
+@import url('./layout/animations.css');
+@import url('./layout/navbar.css');
+@import url('./layout/footer.css');
+
+/* COMPONENTS */
+@import url('./components/buttons.css');
+@import url('./components/produts-test01.css');
+@import url('./components/carousel-test.css');
+
+
+/* PAGES */
+@import url('./pages/contacts.css');
+@import url('./pages/cta-banner.css');
+
+
+/* SECTIONS */
+@import url('./sections/cards.css');
+@import url('./sections/hero.css');
+@import url('./sections/section-test.css');
+
+/* RESPONSIVE */
+@import url('./responsive/mobile.css');
+
